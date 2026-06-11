@@ -1,2 +1,2 @@
 # JavaScript-Todo-Liste
-In diesem Projekt im Modul 294 mussten wir mithilfe von HTML,CSS und JS eine Todo-Liste erstellen
+In diesem Projekt im Modul 294 mussten wir mithilfe von HTML,CSS und JS eine Todo-Liste erstellen. Bei dieser Todo-Liste musste man Todos mit verschiedenen Kriterien erstellen können. Man musste sie ausserdem bearbeiten und löschen können. Die Todos werden nach "Wichtig" und "Dringend" sortiert, damit die wichtigsten und dringendsten Todos oben erscheinen und die weniger wichtigen und dringende unten.
